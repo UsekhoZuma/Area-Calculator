@@ -1,0 +1,7 @@
+T:\ShapeAreaCalculator\ShapeAreaCalculator\bin\Debug\ShapeAreaCalculator.exe.config
+T:\ShapeAreaCalculator\ShapeAreaCalculator\bin\Debug\ShapeAreaCalculator.exe
+T:\ShapeAreaCalculator\ShapeAreaCalculator\bin\Debug\ShapeAreaCalculator.pdb
+T:\ShapeAreaCalculator\ShapeAreaCalculator\obj\Debug\ShapeAreaCalculator.csprojAssemblyReference.cache
+T:\ShapeAreaCalculator\ShapeAreaCalculator\obj\Debug\ShapeAreaCalculator.csproj.CoreCompileInputs.cache
+T:\ShapeAreaCalculator\ShapeAreaCalculator\obj\Debug\ShapeAreaCalculator.exe
+T:\ShapeAreaCalculator\ShapeAreaCalculator\obj\Debug\ShapeAreaCalculator.pdb
